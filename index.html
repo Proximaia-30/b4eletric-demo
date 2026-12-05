@@ -1,0 +1,333 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>B4 Eletric Motors | Motos elétricas em São Gonçalo, RJ</title>
+<meta name="description" content="B4 Eletric Motors: scooters e motos elétricas em São Gonçalo, RJ. MotoChefe DOT 1000W, Bee U1 e mais. Test ride assistido, assistência técnica na loja e autopropelidos sem CNH.">
+<meta property="og:title" content="B4 Eletric Motors | Motos elétricas em São Gonçalo">
+<meta property="og:description" content="MotoChefe DOT 1000W, Bee U1 e mais. Test ride assistido e assistência técnica na loja. Autopropelidos: sem CNH e sem emplacamento.">
+<meta property="og:image" content="og-image.jpg">
+<meta property="og:type" content="website">
+<link rel="icon" href="favicon.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<style>
+:root{--bg:#0a0a0c;--panel:#131316;--red:#e01f2f;--yel:#ffd500;--txt:#f7f5f0;--mut:#a29e97;--line:rgba(255,213,0,.14)}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--txt);font-family:'Segoe UI',system-ui,-apple-system,sans-serif;overflow-x:clip}
+img{max-width:100%;display:block}
+.wrap{max-width:1180px;margin:0 auto;padding:0 20px}
+header{position:fixed;top:0;left:0;right:0;z-index:50;background:rgba(10,10,12,.88);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+header .wrap{display:flex;justify-content:space-between;align-items:center;padding:10px 20px;gap:12px}
+header img{height:44px;width:auto}
+.btn{display:inline-block;background:var(--red);color:#fff;font-weight:800;padding:13px 26px;border-radius:12px;text-decoration:none;font-size:16px;transition:transform .2s,box-shadow .2s}
+.btn:hover{transform:translateY(-2px);box-shadow:0 10px 30px rgba(224,31,47,.35)}
+.btn.bolty{background:var(--yel);color:#141414}
+.btn.liney{background:transparent;border:2px solid var(--yel);color:var(--yel)}
+.hero{min-height:100svh;display:grid;grid-template-columns:1.05fr 1fr;align-items:center;gap:40px;padding:110px 0 40px;position:relative}
+.hero::before{content:'';position:absolute;inset:0;background:radial-gradient(760px 520px at 78% 38%,rgba(224,31,47,.16),transparent 65%),radial-gradient(500px 400px at 15% 80%,rgba(255,213,0,.08),transparent 60%);pointer-events:none}
+.hero .left{animation:rise .9s cubic-bezier(.2,.7,.2,1) both}
+.hero .right{animation:rise 1.1s .2s cubic-bezier(.2,.7,.2,1) both}
+@keyframes rise{from{opacity:0;transform:translateY(36px)}to{opacity:1;transform:none}}
+.hero .logo{width:min(300px,68%);margin-bottom:26px;filter:drop-shadow(0 10px 40px rgba(224,31,47,.25))}
+.eyebrow{color:var(--yel);font-weight:800;text-transform:uppercase;letter-spacing:2px;font-size:13px;margin-bottom:14px}
+h1{font-size:clamp(34px,4.6vw,60px);line-height:1.06;font-weight:900;letter-spacing:-1px}
+h1 em{font-style:normal;color:var(--red);text-shadow:0 0 34px rgba(224,31,47,.45)}
+.sub{color:var(--mut);font-size:18px;line-height:1.6;margin:20px 0 30px;max-width:520px}
+.cta-row{display:flex;gap:14px;flex-wrap:wrap}
+.hero .right img{border-radius:22px;border:1px solid var(--line)}
+.boltline{display:flex;align-items:center;gap:10px;margin-top:34px;color:var(--mut);font-size:14px;font-weight:600}
+.boltline svg{width:18px;height:18px;fill:var(--yel);flex-shrink:0}
+/* sticky charge scene */
+.charge{position:relative;height:260vh}
+.charge .stage{position:sticky;top:0;height:100svh;overflow:hidden;display:flex;align-items:center;justify-content:center;background:radial-gradient(800px 600px at 50% 55%,rgba(224,31,47,.12),transparent 70%)}
+.charge .ghost{position:absolute;font-size:clamp(70px,17vw,240px);font-weight:900;text-transform:uppercase;color:transparent;-webkit-text-stroke:1.5px rgba(255,213,0,.22);white-space:nowrap;letter-spacing:.04em;user-select:none}
+.charge .bolt{position:absolute;width:min(46vw,420px);opacity:.9}
+.charge .bolt path{fill:none;stroke:var(--yel);stroke-width:2.4;stroke-linejoin:round;filter:drop-shadow(0 0 12px rgba(255,213,0,.55))}
+.charge .zoom{position:relative;width:min(72vw,620px);border-radius:24px;overflow:hidden;border:1px solid var(--line);will-change:transform}
+.charge .zoom img{width:100%}
+.charge .watts{position:absolute;bottom:8vh;left:0;right:0;text-align:center;pointer-events:none}
+.charge .watts b{font-size:clamp(40px,7vw,84px);font-weight:900;color:var(--yel);text-shadow:0 0 40px rgba(255,213,0,.35);font-variant-numeric:tabular-nums}
+.charge .watts span{display:block;color:var(--mut);text-transform:uppercase;letter-spacing:3px;font-size:12px;margin-top:6px}
+/* ticker */
+.ticker{background:var(--red);color:#fff;overflow:hidden;contain:content;white-space:nowrap;padding:12px 0;font-weight:800;text-transform:uppercase;letter-spacing:1.5px;font-size:14px;transform:rotate(-1.2deg) scale(1.02)}
+.ticker div{display:inline-block;animation:tick 22s linear infinite}
+@keyframes tick{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+.ticker span{margin:0 26px}
+/* sections */
+section{padding:90px 0}
+h2{font-size:clamp(26px,3.4vw,42px);font-weight:900;letter-spacing:-.5px;margin-bottom:14px}
+h2 em{font-style:normal;color:var(--yel)}
+.lead{color:var(--mut);max-width:640px;line-height:1.65;margin-bottom:44px}
+.mgrid{display:grid;grid-template-columns:1fr 1fr;gap:26px}
+.mcard{background:var(--panel);border:1px solid var(--line);border-radius:22px;overflow:hidden;display:flex;flex-direction:column}
+.mcard .ph{overflow:hidden;contain:paint}
+.mcard .ph img{width:100%;scale:1.15;will-change:transform}
+.mcard .body{padding:24px}
+.mcard h3{font-size:24px;font-weight:900;margin-bottom:4px}
+.mcard .tagline{color:var(--yel);font-size:13px;font-weight:800;text-transform:uppercase;letter-spacing:1.5px;margin-bottom:14px}
+.specs{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:18px}
+.specs li{list-style:none;background:rgba(255,213,0,.08);border:1px solid var(--line);color:var(--txt);font-size:13px;font-weight:700;padding:7px 12px;border-radius:999px}
+.mcard p{color:var(--mut);font-size:15px;line-height:1.6;margin-bottom:20px}
+.mcard .btn{align-self:flex-start;margin-top:auto}
+.altcta{margin-top:26px;background:var(--panel);border:1px dashed rgba(255,213,0,.35);border-radius:18px;padding:22px 24px;display:flex;justify-content:space-between;align-items:center;gap:18px;flex-wrap:wrap}
+.altcta b{font-size:18px}
+.altcta p{color:var(--mut);font-size:14px;margin-top:4px}
+/* contran */
+.law{background:linear-gradient(120deg,rgba(224,31,47,.14),rgba(255,213,0,.06));border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.law .wrap{display:grid;grid-template-columns:auto 1fr;gap:34px;align-items:center}
+.law .badge{width:110px;height:110px;border-radius:26px;background:var(--red);display:grid;place-items:center;box-shadow:0 14px 44px rgba(224,31,47,.4)}
+.law .badge svg{width:54px;height:54px;fill:#fff}
+.law h2{margin-bottom:10px}
+.law p{color:var(--mut);line-height:1.65}
+.law b{color:var(--txt)}
+/* services */
+.sgrid{display:grid;grid-template-columns:1fr 1fr;gap:26px}
+.scard{background:var(--panel);border:1px solid var(--line);border-radius:22px;padding:30px}
+.scard .ic{width:54px;height:54px;border-radius:14px;background:rgba(255,213,0,.1);display:grid;place-items:center;margin-bottom:18px}
+.scard .ic svg{width:28px;height:28px;fill:var(--yel)}
+.scard h3{font-size:21px;font-weight:900;margin-bottom:8px}
+.scard p{color:var(--mut);font-size:15px;line-height:1.6;margin-bottom:18px}
+.scard a{color:var(--yel);font-weight:800;text-decoration:none;font-size:15px}
+/* gallery */
+.gal{columns:2;column-gap:14px}
+.shot{position:relative;margin-bottom:14px;border-radius:16px;overflow:hidden;contain:paint;break-inside:avoid;border:1px solid var(--line)}
+.shot img{width:100%;scale:1.15;will-change:transform}
+.tag{position:absolute;top:10px;left:10px;background:rgba(10,10,12,.8);color:var(--yel);font-size:11px;font-weight:800;text-transform:uppercase;letter-spacing:1px;padding:5px 10px;border-radius:999px;border:1px solid var(--line)}
+/* clientes */
+.clientes .wrap{text-align:center}
+.clientes .lead{margin-left:auto;margin-right:auto}
+.cgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px;max-width:760px;margin:0 auto}
+.cshot{border-radius:18px;overflow:hidden;border:1px solid var(--line)}
+/* final */
+.final{text-align:center;background:radial-gradient(700px 420px at 50% 20%,rgba(224,31,47,.16),transparent 70%)}
+.final .addr{color:var(--mut);margin:14px 0 30px;line-height:1.7}
+/* footer */
+footer{border-top:1px solid var(--line);padding:44px 0 34px;background:#08080a}
+.fgrid{display:flex;justify-content:space-between;align-items:center;gap:20px;flex-wrap:wrap}
+footer img{height:52px;width:auto}
+.social{display:flex;gap:12px}
+.social a{width:44px;height:44px;border-radius:12px;background:var(--panel);border:1px solid var(--line);display:grid;place-items:center}
+.social svg{width:22px;height:22px;fill:var(--txt)}
+.credit{text-align:center;color:var(--mut);font-size:13px;margin-top:30px}
+/* wa float + cookie */
+.wafloat{position:fixed;bottom:22px;right:22px;width:58px;height:58px;background:#25d366;border-radius:50%;display:grid;place-items:center;z-index:60;box-shadow:0 8px 26px rgba(37,211,102,.45);animation:pulse 2.4s infinite}
+.wafloat svg{width:30px;height:30px;fill:#fff}
+@keyframes pulse{0%,100%{transform:scale(1)}50%{transform:scale(1.08)}}
+.cookie{position:fixed;left:20px;bottom:20px;max-width:340px;background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:18px;z-index:70;display:none}
+.cookie.show{display:block}
+.cookie p{font-size:13px;color:var(--mut);line-height:1.55;margin-bottom:12px}
+.cookie .ok{background:var(--yel);color:#141414;border:0;padding:9px 18px;border-radius:9px;font-weight:800;cursor:pointer}
+.cookie .no{background:transparent;border:1px solid var(--mut);color:var(--mut);padding:9px 14px;border-radius:9px;cursor:pointer;margin-left:8px}
+.cookie a{color:var(--yel);font-size:12px;display:inline-block;margin-top:10px}
+.reveal{opacity:0;transform:translateY(30px);transition:opacity .7s,transform .7s}
+.reveal.in{opacity:1;transform:none}
+@media(max-width:860px){
+.ticker{transform:none}
+.ticker div{display:block;animation:none;transform:none;white-space:normal;text-align:center;line-height:1.9}
+.ticker div span:nth-of-type(n+7){display:none}
+.ticker span{margin:0 8px;font-size:13px}
+header img{max-width:46vw;height:44px;width:auto}
+header .btn{flex-shrink:0;padding:10px 14px;font-size:14px}
+.hero{grid-template-columns:1fr;padding-top:100px;text-align:center}
+.hero .left{order:2}.hero .right{order:1}
+.hero .logo{margin:0 auto 20px}
+.sub{margin-left:auto;margin-right:auto}
+.cta-row{justify-content:center}
+.boltline{justify-content:center}
+.charge .ghost{white-space:normal;text-align:center;font-size:22vw;line-height:1.05;width:100%;left:0}
+.mgrid,.sgrid{grid-template-columns:1fr}
+.law .wrap{grid-template-columns:1fr;text-align:center}
+.law .badge{margin:0 auto}
+.gal{columns:1}
+}
+@media(prefers-reduced-motion:reduce){
+*{animation:none!important;transition:none!important}
+.charge{height:auto}.charge .stage{position:static;height:auto;padding:40px 0}
+.reveal{opacity:1;transform:none}
+}
+</style>
+</head>
+<body>
+<header><div class="wrap">
+<img src="img/logo.webp" alt="B4 Eletric Motors">
+<a class="btn bolty" href="https://wa.me/5521967315731?text=Ol%C3%A1!%20Vim%20pelo%20site%20da%20B4%20Eletric%20Motors%20e%20quero%20saber%20mais." target="_blank" rel="noopener">WhatsApp</a>
+</div></header>
+<main>
+<section class="hero" id="topo"><div class="wrap" style="display:contents">
+<div class="left">
+<img class="logo" src="img/logo.webp" alt="B4 Eletric Motors" width="300" height="300">
+<div class="eyebrow">Motos elétricas · São Gonçalo, RJ</div>
+<h1>Potência elétrica, <em>zero gasolina</em>, zero CNH</h1>
+<p class="sub">Scooters e motos elétricas com test ride assistido, assistência técnica na loja e garantia. Autopropelidos: sem CNH, sem placa e sem IPVA.</p>
+<div class="cta-row">
+<a class="btn" href="https://wa.me/5521967315731?text=Ol%C3%A1!%20Vim%20pelo%20site%20da%20B4%20Eletric%20Motors%20e%20quero%20conhecer%20os%20modelos." target="_blank" rel="noopener">Falar com a loja</a>
+<a class="btn liney" href="#modelos">Ver modelos</a>
+</div>
+<div class="boltline"><svg viewBox="0 0 24 24"><path d="M13 2 4 14h7l-2 8 11-14h-8z"/></svg>R. Demétrio Ribeiro, 95 · Porto da Madama, São Gonçalo</div>
+</div>
+<div class="right"><img src="img/dot-card.jpg" alt="Scooter elétrica MotoChefe DOT 1000W na loja B4" width="1088" height="790"></div>
+</div></section>
+
+<div class="charge" id="charge">
+<div class="stage">
+<div class="ghost">1000W</div>
+<svg class="bolt" viewBox="0 0 24 24" aria-hidden="true"><path d="M13 2 4 14h7l-2 8 11-14h-8z"/></svg>
+<div class="zoom"><img src="img/dot-card.jpg" alt="MotoChefe DOT 1000W" loading="lazy"></div>
+<div class="watts"><b id="wattsNum">0</b><span>watts de potência</span></div>
+</div>
+</div>
+
+<div class="ticker"><div>
+<span>Sem CNH</span><span>Sem emplacamento</span><span>Test ride assistido</span><span>Assistência técnica na loja</span><span>Garantia</span><span>São Gonçalo, RJ</span>
+<span>Sem CNH</span><span>Sem emplacamento</span><span>Test ride assistido</span><span>Assistência técnica na loja</span><span>Garantia</span><span>São Gonçalo, RJ</span>
+</div></div>
+
+<section id="modelos"><div class="wrap">
+<h2>Modelos em <em>destaque</em></h2>
+<p class="lead">Autopropelidos dentro da Resolução CONTRAN nº 996/2023: andam sem CNH, sem placa e sem IPVA. Valor sob consulta, chama no WhatsApp.</p>
+<div class="mgrid">
+<div class="mcard reveal">
+<div class="ph"><img src="img/dot-card.jpg" alt="MotoChefe DOT 1000W" loading="lazy" data-speed="0.10"></div>
+<div class="body">
+<h3>MotoChefe DOT 1000W</h3>
+<div class="tagline">Força de moto, custo de bike</div>
+<ul class="specs"><li>1000W</li><li>32 km/h</li><li>Até 50 km</li><li>Bateria de lítio removível 20Ah</li><li>150 kg</li><li>Banco duplo</li><li>Painel digital + NFC</li><li>Freios a disco hidráulicos</li><li>Alarme antifurto</li></ul>
+<p>Motor de 1000W com arrancada forte, bateria de lítio removível para carregar em casa e ignição por NFC. Conforto para dois, com banco duplo e rodas de liga leve aro 10.</p>
+<a class="btn" href="https://wa.me/5521967315731?text=Ol%C3%A1!%20Vim%20pelo%20site%20da%20B4%20e%20quero%20saber%20mais%20sobre%20a%20MotoChefe%20DOT%201000W." target="_blank" rel="noopener">Quero a DOT 1000W</a>
+</div>
+</div>
+<div class="mcard reveal">
+<div class="ph"><img src="img/bee-card.jpg" alt="Bee U1 vermelha na B4" loading="lazy" data-speed="0.10"></div>
+<div class="body">
+<h3>Bee U1</h3>
+<div class="tagline">A cargueira elétrica da Bee</div>
+<ul class="specs"><li>Motor Bosch 800W</li><li>28 a 32 km/h</li><li>65 a 75 km</li><li>Bateria 60V 26Ah</li><li>Leva 200 kg</li><li>Rodas aro 10</li><li>Pode ir na ciclovia</li></ul>
+<p>Chassi duplo em U, motor Bosch e capacidade de 200 kg: serve para o trabalho e para o dia a dia. Segundo a Bee, pode circular em ciclovias, ciclofaixas e vias de até 40 km/h.</p>
+<a class="btn" href="https://wa.me/5521967315731?text=Ol%C3%A1!%20Vim%20pelo%20site%20da%20B4%20e%20quero%20saber%20mais%20sobre%20a%20Bee%20U1." target="_blank" rel="noopener">Quero a Bee U1</a>
+</div>
+</div>
+</div>
+<div class="altcta reveal">
+<div><b>Bee Type 2 500W e outros modelos</b><p>A loja trabalha com mais autopropelidos e scooters. Pergunta o que chegou.</p></div>
+<a class="btn bolty" href="https://wa.me/5521967315731?text=Ol%C3%A1!%20Vim%20pelo%20site%20da%20B4%20e%20quero%20saber%20sobre%20a%20Bee%20Type%202%20e%20outros%20modelos." target="_blank" rel="noopener">Perguntar no WhatsApp</a>
+</div>
+</div></section>
+
+<section class="law"><div class="wrap reveal">
+<div class="badge"><svg viewBox="0 0 24 24"><path d="M12 2 1 21h22L12 2zm0 4.2L19.5 19h-15L12 6.2zM11 10v4h2v-4h-2zm0 5.5V17h2v-1.5h-2z"/></svg></div>
+<div>
+<h2>Sem CNH, sem placa, <em>sem IPVA</em></h2>
+<p>Pela <b>Resolução CONTRAN nº 996/2023</b>, autopropelidos de até <b>1000W</b> e <b>32 km/h</b> dispensam habilitação, emplacamento e IPVA. É só carregar na tomada e sair andando.</p>
+</div>
+</div></section>
+
+<section id="servicos"><div class="wrap">
+<h2>A loja que <em>anda junto</em></h2>
+<p class="lead">Comprar moto elétrica na B4 vem com estrutura: você testa antes e tem onde voltar depois.</p>
+<div class="sgrid">
+<div class="scard reveal">
+<div class="ic"><svg viewBox="0 0 24 24"><path d="M12 4a4 4 0 1 1 0 8 4 4 0 0 1 0-8zm0 10c4.4 0 8 2.2 8 5v1H4v-1c0-2.8 3.6-5 8-5z"/></svg></div>
+<h3>Test ride assistido</h3>
+<p>Você anda na moto com alguém da equipe do lado, aprendendo acelerador, freios e recarga antes de decidir.</p>
+<a href="https://wa.me/5521967315731?text=Ol%C3%A1!%20Quero%20agendar%20um%20test%20ride%20assistido%20na%20B4." target="_blank" rel="noopener">Agendar test ride</a>
+</div>
+<div class="scard reveal">
+<div class="ic"><svg viewBox="0 0 24 24"><path d="M21.7 18.3 13.4 10a5.5 5.5 0 0 0-7.1-7.1l3.5 3.5-2.8 2.8-3.5-3.5a5.5 5.5 0 0 0 7.1 7.1l8.3 8.3c.4.4 1 .4 1.4 0l1.4-1.4c.4-.4.4-1 0-1.4z"/></svg></div>
+<h3>Assistência técnica na loja</h3>
+<p>Manutenção, revisão e peças com a equipe que conhece cada modelo. Sua moto não fica parada esperando oficina.</p>
+<a href="https://wa.me/5521967315731?text=Ol%C3%A1!%20Preciso%20de%20assist%C3%AAncia%20t%C3%A9cnica%20para%20minha%20moto%20el%C3%A9trica." target="_blank" rel="noopener">Falar com a oficina</a>
+</div>
+</div>
+</div></section>
+
+<section id="real"><div class="wrap reveal">
+<h2>A loja, <em>de verdade</em></h2>
+<p class="lead">Fotos reais da B4, da equipe e de quem já passou por aqui.</p>
+<div class="gal">
+<div class="shot"><span class="tag">Foto real</span><img src="img/real-04.jpg" alt="Fachada da loja B4" loading="lazy" data-speed="0.06"></div>
+<div class="shot"><span class="tag">Foto real</span><img src="img/real-08.jpg" alt="Letreiro neon B4" loading="lazy" data-speed="0.06"></div>
+<div class="shot"><span class="tag">Foto real</span><img src="img/real-01.jpg" alt="Equipe B4 na porta da loja" loading="lazy" data-speed="0.06"></div>
+<div class="shot"><span class="tag">Foto real</span><img src="img/real-06.jpg" alt="Parede verde com logo B4" loading="lazy" data-speed="0.06"></div>
+<div class="shot"><span class="tag">Foto real</span><img src="img/real-09.jpg" alt="Equipe B4 com bike elétrica" loading="lazy" data-speed="0.06"></div>
+</div>
+</div></section>
+
+<section class="clientes" id="clientes"><div class="wrap reveal">
+<h2>Clientes <em>satisfeitos</em></h2>
+<p class="lead">Quem comprou na B4 volta. O destaque de feedbacks no Instagram da loja está cheio deles.</p>
+<div class="cgrid">
+<div class="cshot"><img src="img/cliente-00.jpg" alt="Clientes B4 em frente à loja" loading="lazy"></div>
+</div>
+</div></section>
+
+<section class="final" id="cta"><div class="wrap reveal">
+<h2>Bora trocar gasolina por <em>tomada</em>?</h2>
+<p class="addr">R. Demétrio Ribeiro, 95 · Porto da Madama, São Gonçalo, RJ<br>Chama no WhatsApp e agenda seu test ride assistido.</p>
+<a class="btn" href="https://wa.me/5521967315731?text=Ol%C3%A1!%20Vim%20pelo%20site%20da%20B4%20Eletric%20Motors%20e%20quero%20agendar%20uma%20visita." target="_blank" rel="noopener">Chamar no WhatsApp</a>
+</div></section>
+</main>
+<footer><div class="wrap">
+<div class="fgrid">
+<img src="img/logo.webp" alt="B4 Eletric Motors">
+<div class="social">
+<a href="https://wa.me/5521967315731" target="_blank" rel="noopener" aria-label="WhatsApp"><svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.5 14.2c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.4-.7-2.9-1.2-4.7-4.1-4.9-4.3-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5s.8 1.9.8 2c.1.1.1.3 0 .5l-.4.6c-.1.2-.3.4-.1.7.2.3.8 1.3 1.7 2.1 1.2 1.1 2.2 1.4 2.5 1.5.3.1.5.1.7-.1l.9-1c.2-.3.4-.2.7-.1l2 1c.3.1.5.2.6.4 0 .1 0 .7-.2 1.2Z"/></svg></a>
+<a href="https://www.instagram.com/b4eletricmotors/" target="_blank" rel="noopener" aria-label="Instagram"><svg viewBox="0 0 24 24"><path d="M12 2.2c3.2 0 3.6 0 4.8.1 3.3.1 4.8 1.7 4.9 4.9.1 1.3.1 1.6.1 4.8s0 3.6-.1 4.8c-.1 3.2-1.7 4.8-4.9 4.9-1.3.1-1.6.1-4.8.1s-3.6 0-4.8-.1c-3.3-.1-4.8-1.7-4.9-4.9-.1-1.3-.1-1.6-.1-4.8s0-3.6.1-4.8C2.4 4 4 2.4 7.2 2.3 8.4 2.2 8.8 2.2 12 2.2Zm0 3.6a6.2 6.2 0 1 0 0 12.4 6.2 6.2 0 0 0 0-12.4Zm0 10.2a4 4 0 1 1 0-8 4 4 0 0 1 0 8Zm6.4-10.4a1.4 1.4 0 1 1-2.9 0 1.4 1.4 0 0 1 2.9 0Z"/></svg></a>
+</div>
+</div>
+<div class="credit"><a href="privacidade.html" style="color:var(--mut)">Política de privacidade</a><br><br>Demo feita pela <b>Próxima IA</b></div>
+</div></footer>
+<a class="wafloat" href="https://wa.me/5521967315731?text=Ol%C3%A1!%20Vim%20pelo%20site%20da%20B4%20Eletric%20Motors." target="_blank" rel="noopener" aria-label="Falar no WhatsApp"><svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.5 14.2c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.4-.7-2.9-1.2-4.7-4.1-4.9-4.3-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5s.8 1.9.8 2c.1.1.1.3 0 .5l-.4.6c-.1.2-.3.4-.1.7.2.3.8 1.3 1.7 2.1 1.2 1.1 2.2 1.4 2.5 1.5.3.1.5.1.7-.1l.9-1c.2-.3.4-.2.7-.1l2 1c.3.1.5.2.6.4 0 .1 0 .7-.2 1.2Z"/></svg></a>
+<div class="cookie" id="cookie">
+<p>Usamos cookies para melhorar sua experiência, conforme a LGPD. Nada é coletado sem o seu OK.</p>
+<button class="ok" onclick="cookieSet('sim')">Aceitar</button>
+<button class="no" onclick="cookieSet('nao')">Recusar</button>
+<a href="privacidade.html">Saiba mais</a>
+</div>
+<script>
+var charge=document.getElementById('charge');
+var stage=charge.querySelector('.stage');
+var ghost=charge.querySelector('.ghost');
+var bolt=charge.querySelector('.bolt path');
+var zoom=charge.querySelector('.zoom');
+var watts=document.getElementById('wattsNum');
+var boltLen=bolt.getTotalLength();
+bolt.style.strokeDasharray=boltLen;
+bolt.style.strokeDashoffset=boltLen;
+var pls=[...document.querySelectorAll('[data-speed]')];
+var reduced=matchMedia('(prefers-reduced-motion: reduce)').matches;
+function frame(){
+  var vh=innerHeight;
+  if(!reduced){
+    var r=charge.getBoundingClientRect();
+    var total=r.height-vh;
+    var p=Math.min(1,Math.max(0,-r.top/total));
+    var sc=0.55+0.45*p;
+    zoom.style.transform='scale('+sc.toFixed(3)+')';
+    bolt.style.strokeDashoffset=boltLen*(1-p);
+    watts.textContent=Math.round(1000*p).toLocaleString('pt-BR');
+    ghost.style.transform='translateY('+((0.5-p)*140).toFixed(1)+'px)';
+  } else {
+    watts.textContent='1.000';
+    bolt.style.strokeDashoffset=0;
+  }
+  pls.forEach(function(el){
+    if(reduced) return;
+    var b=el.getBoundingClientRect();
+    var off=(b.top+b.height/2-vh/2)*parseFloat(el.dataset.speed);
+    el.style.transform='translate3d(0,'+(-off).toFixed(1)+'px,0)';
+  });
+}
+var tick=false;
+addEventListener('scroll',function(){if(!tick){tick=true;requestAnimationFrame(function(){frame();tick=false})}},{passive:true});
+addEventListener('resize',frame);
+frame();
+var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{threshold:.12});
+document.querySelectorAll('.reveal').forEach(function(el){io.observe(el)});
+function cookieSet(v){localStorage.setItem('b4_cookie',v);document.getElementById('cookie').classList.remove('show')}
+if(!localStorage.getItem('b4_cookie')){setTimeout(function(){document.getElementById('cookie').classList.add('show')},1200)}
+</script>
+</body>
+</html>
